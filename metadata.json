@@ -1,0 +1,8 @@
+{
+  "name": "Kirana Yaad",
+  "description": "A smart grocery list application that allows users to add items using their voice, find nearby shops, and manage orders. It leverages AI to parse voice commands.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
